@@ -1,0 +1,27 @@
+{
+  "name": "taopulse",
+  "version": "1.0.0",
+  "description": "Live Bittensor dTAO Multi-Subnet Staking Portfolio, On-Chain Slippage Optimizer & Risk Rebalancer.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "bittensor",
+    "dtao",
+    "subnets",
+    "staking",
+    "portfolio",
+    "defi",
+    "subtensor"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "vite": "^6.2.0",
+    "vitest": "^3.1.1"
+  }
+}

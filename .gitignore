@@ -1,0 +1,4 @@
+node_modules/
+dist/
+demo/*.mp4
+.DS_Store
