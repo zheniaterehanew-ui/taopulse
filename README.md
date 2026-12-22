@@ -1,6 +1,13 @@
 # TaoPulse — Bittensor dTAO Multi-Subnet Staking Portfolio & On-Chain Yield Optimizer
 
+**Live App:** [https://zheniaterehanew-ui.github.io/taopulse/](https://zheniaterehanew-ui.github.io/taopulse/)  
+**Hackathon:** 2026 Bittensor Global Hackathon — **Track 3: Build with Bittensor Subnets**
+
+![TaoPulse Live dTAO Multi-Subnet Staking Portfolio](demo/taopulse_hero.png)
+
 **TaoPulse** is a zero-backend consumer DeFi portfolio studio built for **Track 3: Build with Bittensor Subnets** of the **2026 Bittensor Global Hackathon**.
+
+![TaoPulse Blue-Chip Core 1,000 TAO Strategy](demo/taopulse_bluechip.png)
 
 It connects directly from the browser to **Bittensor Finney Mainnet (`wss://entrypoint-finney.opentensor.ai:443`)** and **Bittensor Testnet (`wss://test.finney.opentensor.ai:443`)** using a custom zero-dependency Substrate SCALE binary decoder, empowering TAO holders to construct diversified multi-subnet Alpha staking baskets with live on-chain swap quotes and prune-risk protection.
 
